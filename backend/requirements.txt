@@ -1,0 +1,29 @@
+# OmniDoc AI Backend Dependencies
+
+# Web Framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# PDF Processing
+PyMuPDF==1.23.22
+pdf2image==1.17.0
+
+# OCR
+pytesseract==0.3.10
+opencv-python-headless==4.9.0.80
+Pillow==10.2.0
+numpy==1.26.4
+
+# AI/ML
+google-generativeai==0.4.1
+
+# Vector Database
+chromadb==0.4.22
+
+# Utilities
+pydantic==2.6.1
+python-dotenv==1.0.1
+
+# Optional: For better text processing
+regex==2023.12.25
