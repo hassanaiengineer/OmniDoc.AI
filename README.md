@@ -248,4 +248,6 @@ For support or feature requests, please contact:
 
 ---
 
-**OmniDoc AI** - Turn messy documents into AI-ready knowledge.
+**Note** - If you want frontend folder send email to me :)
+
+
